@@ -1,0 +1,8 @@
+RANDOM_SEED = 42
+
+A_TRUE = 0.7
+B_TRUE = 0.5
+NOISE_STD = 0.05
+
+T_STEPS = 1000
+X0 = 0.0
