@@ -104,7 +104,7 @@ the linear model still approximates the next–state values reasonably well.
 
 **True vs predicted next state:**
 
-![Linear Identification](sandbox:/mnt/data/Figure_1.png)
+![Linear Identification](assets/Figure_1.png)
 
 ---
 
@@ -120,13 +120,13 @@ including the sinusoidal component that the linear model cannot express.
 
 The MLP converges quickly, reaching a stable low error:
 
-![Training MSE](sandbox:/mnt/data/Figure_2.png)
+![Training MSE](assets/Figure_2.png)
 
 ### **Prediction Accuracy**
 
 On unseen test data, the neural network’s predictions almost perfectly overlap with the true system output, capturing the nonlinear oscillations with high fidelity:
 
-![Nonlinear Prediction](sandbox:/mnt/data/Figure_3.png)
+![Nonlinear Prediction](assets/Figure_3.png)
 
 ---
 
@@ -256,5 +256,6 @@ It reflects my interest in the intersection of machine learning, system modeling
 - Identification using real-world datasets  
 - Learning-based Model Predictive Control (MPC)  
 - Higher-dimensional system identification  
+
 
 
